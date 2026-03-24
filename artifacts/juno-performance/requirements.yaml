@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For premium smooth scroll animations and fade-ins"
+  "chart.js": "Core charting library for the dashboard demo"
+  "react-chartjs-2": "React wrapper for chart.js"
+  "lucide-react": "For beautiful consistent icons"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to cleanly merge tailwind classes"
+
+images: []
+
+notes:
+  - "This is a frontend-only application with no backend dependencies."
+  - "Chart.js is used for the complex interactive dashboard mockups."

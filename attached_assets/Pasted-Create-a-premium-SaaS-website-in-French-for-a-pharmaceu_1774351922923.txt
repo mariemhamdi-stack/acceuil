@@ -1,0 +1,257 @@
+Create a premium SaaS website in French for a pharmaceutical analytics platform called "JUNO Performance".
+
+The website must include:
+
+1) a modern SaaS landing page
+2) a simulated interactive dashboard preview
+
+The design must look like a high-end technology startup similar to:
+
+Stripe
+Palantir
+Salesforce
+Datadog
+McKinsey Digital
+
+Technology stack:
+
+HTML
+Tailwind CSS
+Chart.js
+Light JavaScript animations
+
+Design style:
+
+clean
+minimal
+high-end SaaS
+white and soft blue palette
+large typography
+rounded cards
+soft shadows
+modern UI spacing
+
+Responsive design for desktop, tablet and mobile.
+
+Add smooth UI animations:
+
+fade-in sections on scroll
+hover animations
+smooth transitions
+
+--------------------------------------------------
+
+HEADER
+
+Logo text:
+
+JUNO Performance
+
+Navigation:
+
+Solution
+Fonctionnalités
+Impact
+Démo
+
+Primary button:
+
+Demander une démo
+
+Sticky header when scrolling.
+
+--------------------------------------------------
+
+HERO SECTION
+
+Small label above title:
+
+NEXT-GEN PHARMA COMMERCIAL PLANNING PLATFORM
+
+Title:
+
+Optimisation intelligente de la performance commerciale pharmaceutique
+
+Subtitle:
+
+JUNO Performance permet aux laboratoires pharmaceutiques de transformer leurs données de ventes en objectifs commerciaux précis et en dimensionnement et allocation optimale de la force de vente.
+
+Buttons:
+
+Voir la plateforme
+Demander une démo
+
+On the right side create a dashboard preview mockup.
+
+--------------------------------------------------
+
+PROBLEM SECTION
+
+Title:
+
+La planification commerciale pharmaceutique reste encore largement manuelle
+
+4 cards with icons:
+
+Objectifs commerciaux définis manuellement
+
+Territoires commerciaux mal équilibrés
+
+Allocation inefficace des délégués médicaux
+
+Décisions basées sur l’intuition plutôt que sur la donnée
+
+--------------------------------------------------
+
+SOLUTION SECTION
+
+Title:
+
+Une plateforme intelligente de planification commerciale
+
+Cards showing:
+
+Objectifs nationaux par produit
+
+Objectifs régionaux par région
+
+Objectifs régionaux par gouvernorat
+
+Objectifs régionaux par secteur
+
+Dimensionnement et allocation optimale de la force de vente
+
+--------------------------------------------------
+
+HOW IT WORKS
+
+Title:
+
+Comment fonctionne JUNO Performance
+
+4 cards:
+
+Analyse des ventes historiques
+
+Segmentation géographique
+
+Paramètres stratégiques
+
+Optimisation commerciale
+
+--------------------------------------------------
+
+OUTPUT SECTION
+
+Title:
+
+Ce que vous obtenez
+
+Cards:
+
+Objectifs nationaux par produit
+
+Objectifs régionaux par région, gouvernorat et secteur
+
+Dimensionnement et Allocation optimale de la force de vente
+
+--------------------------------------------------
+
+BUSINESS IMPACT
+
+Title:
+
+Impact direct sur la performance commerciale
+
+Grid with benefits:
+
+meilleure couverture du marché
+
+pression promotionnelle optimisée
+
+équilibrage de la charge des équipes terrain
+
+objectifs commerciaux réalistes
+
+décisions managériales basées sur la donnée
+
+--------------------------------------------------
+
+JUNO ECOSYSTEM
+
+Title:
+
+Une solution intégrée dans l’écosystème JUNO
+
+Two blocks:
+
+JUNO STOCK
+Analyse des ventes et des stocks pharmaceutiques
+
+JUNO PERFORMANCE
+Optimisation de la planification commerciale
+
+--------------------------------------------------
+
+DASHBOARD DEMO SECTION
+
+Create a simulated dashboard using Chart.js including:
+
+1 Sales performance chart
+
+2 Territory performance chart
+
+3 Sales targets table
+
+4 Field force allocation example
+
+Use placeholder data.
+
+Charts should look like a modern analytics SaaS platform.
+
+--------------------------------------------------
+
+CTA SECTION
+
+Title:
+
+Découvrez JUNO Performance
+
+Text:
+
+Planifiez une démonstration et découvrez comment JUNO Performance peut transformer la planification commerciale de votre laboratoire.
+
+Button:
+
+Demander une démo
+
+--------------------------------------------------
+
+FOOTER
+
+Minimal professional footer.
+
+Text:
+
+JUNO Performance  
+Pharmaceutical Sales Optimization Platform
+
+Links:
+
+Solution
+Fonctionnalités
+Démo
+Contact
+
+--------------------------------------------------
+
+Output:
+
+Generate a complete working website with:
+
+HTML
+Tailwind CSS
+Chart.js
+basic JavaScript
+
+in a single HTML file.
